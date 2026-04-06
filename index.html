@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric Dourado | Portifolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050506;
+      --bg-soft: #0f1115;
+      --panel: #131722;
+      --text: #e9edf5;
+      --muted: #9aa4b5;
+      --accent: #30d5c8;
+      --accent-2: #ff6f61;
+    }
+    * { font-family: 'Space Grotesk', sans-serif; }
+    body { background: var(--bg); color: var(--text); }
+    a { color: var(--accent); }
+    .navbar { background: rgba(5,5,6,0.75); backdrop-filter: blur(8px); }
+    .hero {
+      min-height: 80vh;
+      display: grid;
+      align-items: center;
+      padding: 5rem 0;
+      background: radial-gradient(120% 120% at 20% 20%, rgba(48,213,200,0.18) 0, transparent 40%),
+                  radial-gradient(90% 90% at 80% 0%, rgba(255,111,97,0.18) 0, transparent 45%),
+                  var(--bg);
+    }
+    .glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+      border-radius: 18px;
+    }
+    .chip { border: 1px solid rgba(255,255,255,0.1); border-radius: 999px; padding: 0.4rem 0.9rem; display: inline-flex; align-items: center; gap: 0.35rem; background: rgba(255,255,255,0.03); color: var(--muted); }
+    .chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    .section-title { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.9rem; color: var(--muted); }
+    .project-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 16px;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    .project-card:hover { transform: translateY(-6px); border-color: rgba(48,213,200,0.7); box-shadow: 0 25px 60px rgba(0,0,0,0.35); }
+    .project-thumb {
+      height: 200px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .project-thumb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 0%, rgba(5,5,6,0.85) 100%);
+    }
+    .pill {
+      display: inline-block;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(48,213,200,0.12);
+      color: var(--text);
+      border: 1px solid rgba(48,213,200,0.5);
+      font-size: 0.85rem;
+    }
+    .contact-card a { text-decoration: none; color: var(--text); }
+    footer { color: var(--muted); padding: 1.5rem 0 2.5rem; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-white fw-semibold" href="#">Eric Dourado</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link text-white" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#skills">Perfil Técnico</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="glass p-4 p-md-5">
+            <div class="chip mb-3"><i></i><span>Freelancer web</span></div>
+            <h1 class="display-5 fw-bold text-white mb-3">Eric Dourado<br>Portifolio 2026</h1>
+            <p class="fs-5 text-white-50">Crio interfaces limpas, responsivas e rapidas usando HTML, CSS, JavaScript e Bootstrap. Foco em entregar experiencia polida para clientes e usuarios.</p>
+            <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+              <a class="btn btn-lg btn-outline-light" href="#projetos">Ver projetos</a>
+              <a class="btn btn-lg btn-success" href="https://wa.me/5527996948351" target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
+            </div>
+            <div class="d-flex flex-wrap gap-3 mt-4 text-white-50">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Bootstrap 5</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 offset-lg-1">
+          <div class="glass p-4">
+            <p class="section-title mb-2">Perfil</p>
+            <p class="fs-6 text-white-50 mb-4">Baseado nos dados compartilhados: LinkedIn, GitHub, email e WhatsApp. Ajuste este texto se desejar adicionar mais detalhes de experiencia.</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-dark border-light" href="https://www.linkedin.com/in/eric-dourado-de-santana-dos-santos-ab3826211/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a class="btn btn-dark border-light" href="https://github.com/ericdourado?tab=repositories" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="btn btn-dark border-light" href="mailto:ericdourado1@hotmail.com">ericdourado1@hotmail.com</a>
+              <a class="btn btn-dark border-light" href="https://wa.me/5527996948351" target="_blank" rel="noreferrer">WhatsApp: +55 27 99694-8351</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pb-5">
+    <section id="sobre" class="container py-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <p class="section-title mb-2">Sobre</p>
+          <h2 class="h3 text-white mb-3">Profissional focado em entrega rapida e visual impactante</h2>
+          <p class="text-white-50">Este portifolio usa tema black, tipografia Space Grotesk e componentes Bootstrap customizados. O objetivo e demonstrar projetos com clareza para clientes que buscam landing pages e hotsites.</p>
+        </div>
+        <div class="col-lg-6">
+          <div class="glass p-4">
+            <p class="section-title mb-2">Servicos</p>
+            <div class="d-flex flex-column gap-3 text-white-50">
+              <div><strong class="text-white">Landing pages</strong><br>Design responsivo, otimizacao de conversao, copy enxuta.</div>
+              <div><strong class="text-white">Sites institucionais</strong><br>Identidade visual alinhada ao negocio, navegacao simples.</div>
+              <div><strong class="text-white">Protótipos web</strong><br>Provas de conceito e MVPs sem backend, prontos para validar ideias.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container py-5">
+      <p class="section-title mb-2">Perfil Técnico</p>
+      <div class="glass p-4">
+        <h3 class="h5 text-white mb-2">Desenvolvedor FullStack PL</h3>
+        <p class="text-white-50 mb-0">PHP | Laravel | JavaScript | Vue.js | SQL | T-SQL | Azure DevOps</p>
+      </div>
+    </section>
+
+    <section id="projetos" class="container py-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <p class="section-title mb-0">Projetos</p>
+        <a class="text-decoration-none" href="mailto:ericdourado1@hotmail.com">Disponivel para novos projetos</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <a class="text-decoration-none" href="../project-landing/index.html">
+            <div class="project-card h-100">
+              <div class="project-thumb" style="background-image: linear-gradient(135deg, rgba(48,213,200,0.6), rgba(5,5,6,0.9)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80');"></div>
+              <div class="p-4">
+                <h3 class="h5 text-white">Landing creativa</h3>
+                <p class="text-white-50 mb-3">Landing page voltada para agendamento de consultorias e captacao de leads.</p>
+                <div class="d-flex gap-2 flex-wrap"></div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-6">
+          <a class="text-decoration-none" href="../project-dashboard/index.html">
+            <div class="project-card h-100">
+              <div class="project-thumb" style="background-image: linear-gradient(135deg, rgba(255,111,97,0.6), rgba(5,5,6,0.9)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80');"></div>
+              <div class="p-4">
+                <h3 class="h5 text-white">Dashboard simples</h3>
+                <p class="text-white-50 mb-3">Painel com cards e metricas estaticas para demonstrar visual de produto digital.</p>
+                <div class="d-flex gap-2 flex-wrap"></div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <p class="section-title mb-2">Contato</p>
+          <div class="glass p-4 contact-card">
+            <h3 class="h5 text-white">Vamos conversar</h3>
+            <p class="text-white-50">Escolha o canal preferido para falar comigo.</p>
+            <div class="d-flex flex-column gap-2">
+              <a href="https://wa.me/5527996948351" target="_blank" rel="noreferrer">WhatsApp: +55 27 99694-8351</a>
+              <a href="mailto:ericdourado1@hotmail.com">Email: ericdourado1@hotmail.com</a>
+              <a href="https://www.linkedin.com/in/eric-dourado-de-santana-dos-santos-ab3826211/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com/ericdourado?tab=repositories" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="glass p-4 h-100">
+            <p class="section-title mb-2">Disponibilidade</p>
+            <ul class="list-unstyled text-white-50 mb-0">
+              <li>• Projetos de landing page</li>
+              <li>• Sites institucionais</li>
+              <li>• Provas de conceito web</li>
+            </ul>
+            <div class="mt-3">
+              <a class="btn btn-outline-light w-100" href="mailto:ericdourado1@hotmail.com">Solicitar proposta</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container text-center">
+    <small>Construido com HTML, CSS e Bootstrap. Tema black com acentos em verde e coral.</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
